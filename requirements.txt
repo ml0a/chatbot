@@ -1,0 +1,12 @@
+# LangChain 1.x agent stack
+langchain>=1.0.0,<2.0.0
+langchain-openai>=1.0.0,<2.0.0
+langgraph>=1.0.0,<2.0.0
+langchain-tavily>=0.2.0,<1.0.0
+
+# UI and configuration
+streamlit>=1.40.0,<2.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Tests
+pytest>=8.0.0,<10.0.0
